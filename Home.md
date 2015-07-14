@@ -1,6 +1,7 @@
 Home of various libraries that support extensions (not the core).
 
 ### General development wikis
+* Assembly Versions: Guidelines for setting assembly versions
 * Extension Libraries: Summary of components that contain functionality shared by extensions
 * Windows installers: Windows setup programs for LANDIS-II extensions
 
