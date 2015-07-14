@@ -1,8 +1,12 @@
 Home of various libraries that support extensions (not the core).
 
 ### General development wikis
-* Nuget: Package manager for NET/Mono software
+
 
 ### Library-specific wikis
+* Biomass Harvest Library: Code for cutting biomass cohorts at individual sites
 * [Harvest Management](Harvest Management Library): Code for simulating harvest management
 * [Site Harvest](Site Harvest Library): Code for selecting and cutting whole cohorts at individual sites
+
+### Miscellaneous development wikis (not officially endorsed by the Technical Advisory Committee)
+* Nuget: Package manager for NET/Mono software 
