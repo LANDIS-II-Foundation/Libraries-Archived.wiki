@@ -33,7 +33,7 @@ Version 1.0.0 (release candidate 1) -- 20 January 2015
 Version 0.5.1 -- 24 November 2014
 
   *  Library now released as NuGet package instead of as a zip file.
-  *  [https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F0.5.1  Browse source].
+  *  [Browse source](https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F0.5.1).
 
 [https://bintray.com/landis-ii/libraries/Site-Harvest/0.5/view  Version 0.5] -- 24 October 2014
 
