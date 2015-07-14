@@ -23,7 +23,7 @@ Version 1.1
 Version 1.0.0 (official release) -- 18 February 2015
 
 * Release candidate 1 was promoted without any changes.
-* [https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F1.0.0  Browse source].
+* [Browse source](https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F1.0.0).
 
 Version 1.0.0 (release candidate 1) -- 20 January 2015
 
