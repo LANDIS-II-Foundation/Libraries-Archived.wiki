@@ -35,7 +35,7 @@ Version 0.5.1 -- 24 November 2014
   *  Library now released as NuGet package instead of as a zip file.
   *  [Browse source](https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F0.5.1).
 
-[https://bintray.com/landis-ii/libraries/Site-Harvest/0.5/view  Version 0.5] -- 24 October 2014
+[Version 0.5](https://bintray.com/landis-ii/libraries/Site-Harvest/0.5/view) -- 24 October 2014
 
-  *  First release after the original [HarvestLib Harvest library] was split into two libraries (this library and the [HarvestManagementLib Harvest Management] library).
+  *  First release after the original Harvest Library was split into two libraries (this library and the [Harvest Management](Harvest Management Library).
   *  [https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F0.5  Browse source].
