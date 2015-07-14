@@ -1,20 +1,13 @@
-#summary Code for selecting and cutting whole cohorts at individual sites.
-
-= Site Harvest Library =
+# Site Harvest Library
 
 This library is one of the HarvestLibraries.
 It provides functionality for selecting and cutting whole cohorts at individual sites on the landscape.  Selection is based on cohort ages.
 
-
-== Custodian ==
-
+## Custodian
 Eric Gustafson
 
-
-== Source Code ==
-
-[https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftrunk  Browse the project’s trunk]
-
+## Source Code
+[Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/site-harvest/trunk)
 
 == Binary Releases ==
 
