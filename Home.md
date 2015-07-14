@@ -1,5 +1,8 @@
 Home of various libraries that support extensions (not the core).
 
-### Library documentation
-* [Harvest Management](Harvest Management Library)
+### General development wikis
+* Nuget
+
+### Library-specific wikis
+* [Harvest Management](Harvest Management Library): Code for simulating harvest management
 * [Site Harvest](Site Harvest Library)
