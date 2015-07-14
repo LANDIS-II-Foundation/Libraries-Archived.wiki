@@ -8,6 +8,5 @@ Home of various libraries that support extensions (not the core).
 * [Harvest Management](Harvest Management Library): Code for simulating harvest management
 * [Site Harvest](Site Harvest Library): Code for selecting and cutting whole cohorts at individual sites
 
-### Miscellaneous development wikis 
-_(not officially endorsed by the Technical Advisory Committee)_
+### Miscellaneous development wikis _(not officially endorsed by the Technical Advisory Committee)_
 * Nuget: Package manager for NET/Mono software 
