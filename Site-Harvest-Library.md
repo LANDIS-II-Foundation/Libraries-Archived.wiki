@@ -13,19 +13,17 @@ Eric Gustafson
 
 The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
-
-== Roadmap ==
+## Roadmap
 
 Version 1.1
+* TBD
 
-  *  TBD
-
-== Release History ==
+## Release History
 
 Version 1.0.0 (official release) -- 18 February 2015
 
-  *  Release candidate 1 was promoted without any changes.
-  *  [https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F1.0.0  Browse source].
+* Release candidate 1 was promoted without any changes.
+* [https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F1.0.0  Browse source].
 
 Version 1.0.0 (release candidate 1) -- 20 January 2015
 
