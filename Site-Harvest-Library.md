@@ -9,9 +9,9 @@ Eric Gustafson
 ## Source Code
 [Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/site-harvest/trunk)
 
-== Binary Releases ==
+## Binary Releases
 
-The library [LibraryReleaseProcess  is distributed] as a NuGet package at [https://www.myget.org/gallery/landis-ii  landis-ii feed] at myget.org.
+The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
 
 == Roadmap ==
