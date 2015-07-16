@@ -8,7 +8,7 @@ Eric Gustafson
 [Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt/trunk)
 
 ## Binary Releases
-The library is distributed as a NuGet package at landis-ii feed at myget.org.
+The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
 ## Functionality needed for Harvest extensions v3.0
 Pre-salvage treatment [v1.1]
