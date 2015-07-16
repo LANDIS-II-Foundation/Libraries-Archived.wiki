@@ -33,14 +33,10 @@ Version 1.0 (release candidate 1) -- 22 January 2015
 * Resolution for Issue-26 (patch-cutting)
 
 Version 0.7 -- 8 December 2014
+* Library now interacts with the Land Use extension via the "LandUse.AllowHarvest" site variable.
 
-Library now interacts with the Land Use extension via the "LandUse.AllowHarvest" site variable.
-Browse source.
 Version 0.6 -- 3 December 2014
+* Library now released as NuGet package instead of as a zip file.
 
-Library now released as NuGet package instead of as a zip file.
-Browse source.
 Version 0.5 -- 24 October 2014
-
-First release after the original Harvest library? was split into two libraries (this library and the Site Harvest library).
-Browse source.
+* First release after the original Harvest library? was split into two libraries (this library and the [Site Harvest Library](SiteHarvestLibrary).
