@@ -32,4 +32,6 @@ Fileversion: all zeros
 GUID leave empty
 
 The IDE stores the version as an AssemblyVersion attribute in AssemblyInfo.cs. It uses separate text fields for each version part; for example
+
+
     |2|3|*| |
