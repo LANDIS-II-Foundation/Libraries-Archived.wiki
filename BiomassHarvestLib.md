@@ -10,15 +10,14 @@ Eric Gustafson
 ## Binary Releases
 The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
-Roadmap
+## Roadmap
 Future versions
 
-Release History
+## Release History
 Version 1.0.0 (official release) -- 18 February 2015
+* The library's [NuGet package](Nuget) now includes the library's XML documentation file.
+* Updated project to use the official release of [Site Harvest Library](SiteHarvestLib) v1.0.0
 
-The library's NuGet package now includes the library's XML documentation file.
-Updated project to use the official release of SiteHarvestLib v1.0.0
-Browse source.
 Version 1.0.0 (release candidate 1) -- 22 January 2015
 
 The library's API has stabilized.
