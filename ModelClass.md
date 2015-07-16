@@ -5,15 +5,15 @@ An extension will have various source files. Many, if not all, the source files 
 ## Model Class
 A concise technique is to use a static class called "Model" defined in the Model.cs file:
 
-using Landis.Core;
+    using Landis.Core;
 
-namespace Landis.Extension.MyExtension
-{
-    internal static class Model
+    namespace Landis.Extension.MyExtension
     {
-        internal static ICore Core;
+        internal static class Model
+        {
+            internal static ICore Core;
+        }
     }
-}
 The class' Core property is initialized by the PlugIn class in its LoadParameters method:
 
 // PlugIn.cs
