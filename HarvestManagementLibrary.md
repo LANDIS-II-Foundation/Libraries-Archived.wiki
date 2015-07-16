@@ -14,7 +14,7 @@ The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package 
 
 Future versions
 
-* ## Functionality needed for Harvest extensions v3.0
+* Functionality needed for Harvest extensions v3.0
     * Pre-salvage treatment [v1.1]
 * Functionality for future releases (may or may not be in v3.0)
     * Metadata library
@@ -22,7 +22,7 @@ Future versions
 ## Release History
 Version 1.0.0 (official release) -- 19 February 2015
 
-Updated project to use the official release of SiteHarvestLib v1.0.0
+Updated project to use the official release of [SiteHarvestLib](SiteHarvestLibrary) v1.0.0
 Browse source.
 Version 1.1 (alpha 1) -- 5 February 2015
 
