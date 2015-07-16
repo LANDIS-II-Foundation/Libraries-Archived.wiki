@@ -2,8 +2,8 @@
 
 An extension library contains functionality used by more than one extension. For information about extensions themselves, please see the [Extensions web page](http://www.landis-ii.org/extensions). These are the libraries in this Git repository:
 
-* Cohort libraries -- APIs and implementations for different types of cohorts (browse [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/base-cohort-library/src) or [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/cohort-library/src) <sup>1</sup>)
-  * Cohort library -- common code used to define cohort types
+* Cohort libraries -- APIs and implementations for different types of cohorts 
+  * Cohort library -- common code used to define cohort types (browse [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/base-cohort-library/src) or [here](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/cohort-library/src) <sup>1</sup>)
   * [Age Cohort library](AgeCohortLibrary)
   * [Biomass Cohort library](BiomassCohortLibrary)
   * Leaf Biomass Cohort library (browse)
