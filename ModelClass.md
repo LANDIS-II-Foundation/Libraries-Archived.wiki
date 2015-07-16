@@ -16,7 +16,7 @@ A concise technique is to use a static class called "Model" defined in the Model
     }
 The class' Core property is initialized by the PlugIn class in its LoadParameters method:
 
-// PlugIn.cs
+    // PlugIn.cs
 
     public override void LoadParameters(string dataFile,
                                         ICore  modelCore)
@@ -26,35 +26,35 @@ The class' Core property is initialized by the PlugIn class in its LoadParameter
     }
 Other classes can then access the core with the Model.Core property; for example:
 
-// SiteVars.cs
+    // SiteVars.cs
 
-using Landis.Core;
-using Landis.SpatialModeling;
-using Landis.Library.AgeOnlyCohorts;
+    using Landis.Core;
+    using Landis.SpatialModeling;
+    using Landis.Library.AgeOnlyCohorts;
 
-namespace Landis.Extension.MyExtension
-{
-    public static class SiteVars
+    namespace Landis.Extension.MyExtension
     {
-        private static ISiteVar<ISiteCohorts> cohorts;
-        private static ISiteVar<bool> disturbed;
-
-        //---------------------------------------------------------------------
-
-        public static void Initialize()
+        public static class SiteVars
         {
-            cohorts   = Model.Core.GetSiteVar<ISiteCohorts>("Succession.AgeCohorts");
-            disturbed = Model.Core.Landscape.NewSiteVar<bool>();
-        }
+            private static ISiteVar<ISiteCohorts> cohorts;
+            private static ISiteVar<bool> disturbed;
 
-        //---------------------------------------------------------------------
+            //---------------------------------------------------------------------
 
-        public static ISiteVar<ISiteCohorts> Cohorts
-        {
-            get {
-                return cohorts;
+            public static void Initialize()
+            {
+                cohorts   = Model.Core.GetSiteVar<ISiteCohorts>("Succession.AgeCohorts");
+                disturbed = Model.Core.Landscape.NewSiteVar<bool>();
             }
-        }
+
+            //---------------------------------------------------------------------
+
+            public static ISiteVar<ISiteCohorts> Cohorts
+            {
+                get {
+                    return cohorts;
+                }
+            }
 
         //---------------------------------------------------------------------
 
@@ -65,4 +65,4 @@ namespace Landis.Extension.MyExtension
             }
         }
     }
-}
+    }
