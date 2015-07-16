@@ -14,4 +14,4 @@ If the log file has multiple columns of data per species, group columns with the
     ------  ------       ------  ------  ------       ------
 This allows users to make a quick 'eye-ball' comparison among species and also to quickly graph and compare a particular data type for all species in Excel.
 
-(To Do: replace example with actual design from Biomass Harvest event log after the biomass columns are implemented -- issue 25)
+(To Do: replace example with actual design from Biomass Harvest event log after the biomass columns are implemented -- _issue 25 (Need new GitHub issue number_)
