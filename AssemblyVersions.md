@@ -59,4 +59,4 @@ Therefore, you can distribute multiple releases of version 2.3 of your extension
     |2.3 (rel candidate 1)	     |2.3.4100.15000	|Switch from Debug configuration to Release configuration       |
     |2.3 (official)	             |2.3.4100.15000	|Rel candidate 1 passed final testing, so no need to recompile it |
     |2.3.1 (hot fix 1)	         |2.3.4100.15000	|Oops, forgot to update the example file in the installer       |
-    |2.3.2 (hot fix 2)	         |2.3.4122.6600	|Fixed a security vulnerability                                 |
+    |2.3.2 (hot fix 2)	         |2.3.4122.6600	    |Fixed a security vulnerability                                 |
