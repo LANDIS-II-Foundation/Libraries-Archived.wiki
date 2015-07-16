@@ -10,10 +10,14 @@ Eric Gustafson
 ## Binary Releases
 The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
-## Functionality needed for Harvest extensions v3.0
-Pre-salvage treatment [v1.1]
-Functionality for future releases (may or may not be in v3.0)
-Metadata library
+## Roadmap
+
+Future versions
+
+* ## Functionality needed for Harvest extensions v3.0
+    * Pre-salvage treatment [v1.1]
+* Functionality for future releases (may or may not be in v3.0)
+    * Metadata library
 
 ## Release History
 Version 1.0.0 (official release) -- 19 February 2015
