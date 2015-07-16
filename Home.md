@@ -16,7 +16,7 @@ Home of various libraries that support extensions (not the core).
 * [Harvest Libraries](HarvestLibraries): Libraries for harvesting trees on the landscape
 * [Harvest Management](HarvestManagementLibrary): Code for simulating harvest management
 * [Site Harvest](SiteHarvestLibrary): Code for selecting and cutting whole cohorts at individual sites
-* Succession: Code that defines functions used by succession extensions
+* [Succession](SuccessionLibrary): Code that defines functions used by succession extensions
 
 ### Miscellaneous development wikis 
 _(not officially endorsed by the Technical Advisory Committee)_
