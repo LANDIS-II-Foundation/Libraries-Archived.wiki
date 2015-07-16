@@ -18,12 +18,12 @@ This library defines a cohort that has attributes of species and age only.
 Robert Scheller
 
 ## Source Code
-Browse the project’s trunk
+[Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/age-cohort-library)
 
 Binary Releases
-The library is distributed as a NuGet package at landis-ii feed at myget.org.
+The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
-Roadmap
+## Roadmap
 Version 2.1.0 (official release)
 
 Will be done after complete testing with extensions that use this library.
