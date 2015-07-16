@@ -5,7 +5,7 @@ This library is one of the [Harvest Libraries](HarvestLibraries). It provides fu
 Eric Gustafson
 
 ## Source Code
-Browse the project’s trunk
+[Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/biomass-harvest/trunk)
 
 ## Binary Releases
 The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
