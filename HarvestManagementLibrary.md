@@ -29,7 +29,7 @@ Version 1.1 (alpha 1) -- 5 February 2015
 Version 1.0 (release candidate 1) -- 22 January 2015
 * The library's API has stabilized
 * Updated the project to use the new multi-file staging scripts in SDK v6 release 05.
-* Updated SiteHarvestLibrary? dependency to v1.0.0-rc1
+* Updated [Site Harvest Library](SiteHarvestLibrary) dependency to v1.0.0-rc1
 * Resolution for Issue-26 (patch-cutting)
 
 Version 0.7 -- 8 December 2014
