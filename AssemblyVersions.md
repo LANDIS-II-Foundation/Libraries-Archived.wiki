@@ -4,6 +4,7 @@ Extension and library developers should assign version numbers to their assembli
 
 ## Parts of an Assembly Version
 An assembly version has 4 non-negative integers separated by periods:
+
 _major version . minor version . build number . revision number_
 
 ## How to Set the Assembly Version
