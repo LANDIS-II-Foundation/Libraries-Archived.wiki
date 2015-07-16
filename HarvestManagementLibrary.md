@@ -5,9 +5,9 @@ Custodian
 Eric Gustafson
 
 Source Code
-Browse the project’s trunk
+[https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt](Browse) the project’s trunk
 
-Binary Releases
+## Binary Releases
 The library is distributed as a NuGet package at landis-ii feed at myget.org.
 
 ## Functionality needed for Harvest extensions v3.0
