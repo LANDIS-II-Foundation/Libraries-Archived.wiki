@@ -1,7 +1,7 @@
 # Harvest Libraries
 [Site Harvest](SiteHarvestLibrary) -- Code for selecting and cutting whole cohorts at individual sites. Selection is based on cohort ages.
 
-Biomass Harvest -- Code for cutting biomass cohorts. Includes functionality for partial harvesting.
+[Biomass Harvest](BiomassHarvestLib) -- Code for cutting biomass cohorts. Includes functionality for partial harvesting.
 
 [Harvest Management](HarvestManagementLibrary) -- Data types for harvesting forests: management areas, stands, prescriptions. Algorithms for stand ranking, stand selection and site selection.
 
