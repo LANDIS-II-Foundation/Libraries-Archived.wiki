@@ -12,7 +12,7 @@ Home of various libraries that support extensions (not the core).
 * Age Cohort: Code that defines a cohort with attributes of species and age only
 * Biomass: Code for functions shared by extensions that carry biomass as a cohort attribute
 * Biomass Cohort: Code that defines a cohort with attributes of species, age and biomass
-* Biomass Harvest: Code for cutting biomass cohorts at individual sites
+* [Biomass Harvest](BiomassHarvestLib): Code for cutting biomass cohorts at individual sites
 * [Harvest Libraries](HarvestLibraries): Libraries for harvesting trees on the landscape
 * [Harvest Management](HarvestManagementLibrary): Code for simulating harvest management
 * [Site Harvest](SiteHarvestLibrary): Code for selecting and cutting whole cohorts at individual sites
