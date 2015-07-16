@@ -14,18 +14,19 @@ Robert Scheller
 ## Source Code
 [Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/Biomass%20Library/trunk)
 
-Binary Releases
+## Binary Releases
 The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package at [landis-ii feed](https://www.myget.org/gallery/landis-ii) at myget.org.
 
-Roadmap
+## Roadmap
+
 Version 1.0.0 (official release)
+* Will be done after complete testing with extensions that use this library.
 
-Will be done after complete testing with extensions that use this library.
-Release History
+## Release History
+
 Version 1.0.0 (release candidate 2) -- 12 February 2015
+* Changed reference library versions to Landis.Library.AgeOnlyCohorts.2.1.0-rc2 and Landis.Library.BiomassCohorts?.1.3.0-rc2
 
-Changed reference library versions to Landis.Library.AgeOnlyCohorts?.2.1.0-rc2 and Landis.Library.BiomassCohorts?.1.3.0-rc2
 Version 1.0.0 (release candidate 1) -- 26 January 2015
-
-The library's API has stabilized.
-The first release to be distributed as a NuGet package
+* The library's API has stabilized.
+* The first release to be distributed as a NuGet package
