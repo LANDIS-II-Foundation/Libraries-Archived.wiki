@@ -39,4 +39,4 @@ Version 0.6 -- 3 December 2014
 * Library now released as NuGet package instead of as a zip file.
 
 Version 0.5 -- 24 October 2014
-* First release after the original Harvest library? was split into two libraries (this library and the [Site Harvest Library](SiteHarvestLibrary).
+* First release after the original Harvest library was split into two libraries (this library and the [Site Harvest Library](SiteHarvestLibrary).
