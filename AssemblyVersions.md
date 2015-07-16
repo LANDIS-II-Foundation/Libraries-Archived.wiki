@@ -46,17 +46,17 @@ It's recommend that you set the major and minor versions, and use the default va
 ## Default Build and Revision
 The "*" for the build number instructs the compiler to compute the build number from the current date and the revision number from the current time. For the details on how it computes these values, see the Remarks section in the documentation for the [AssemblyVersionAttribute constructor](https://msdn.microsoft.com/en-us/library/system.reflection.assemblyversionattribute.assemblyversionattribute(v=vs.90).aspx).
 
-The advantage of using these date and time based values for build and revision, is that they always increase every time you build your project. For example, if you've set the assembly version to "2.3.*", then each time you build the project, the compiled assembly is assigned a new version "2.3.B.R", where B.R, as a pair, is larger than their counterparts in the version number of the previous build.
+The advantage of using these date and time based values for build and revision, is that they always increase every time you build your project. For example, if you've set the assembly version to "2.3.*", then each time you build the project, the compiled assembly is assigned a new version "2.3._B.R_", where _B.R_, as a pair, is larger than their counterparts in the version number of the previous build.
 
 Therefore, you can distribute multiple releases of version 2.3 of your extension, and each release has a higher assembly version:
 
-Extension Version (Release)	Assembly Version	Notes
-2.3 (alpha 1)	2.3.4000.12345	
-2.3 (alpha 2)	2.3.4000.15000	
-2.3 (beta 1)	2.3.4002.0	
-2.3 (beta 2)	2.3.4007.1965	
-2.3 (beta 3)	2.3.4010.567	
-2.3 (rel candidate 1)	2.3.4100.15000	Switch from Debug configuration to Release configuration
-2.3 (official)	2.3.4100.15000	Rel candidate 1 passed final testing, so no need to recompile it
-2.3.1 (hot fix 1)	2.3.4100.15000	Oops, forgot to update the example file in the installer
-2.3.2 (hot fix 2)	2.3.4122.6600	Fixed a security vulnerability
+|Extension Version (Release) | Assembly Version | Notes                                                         |
+|2.3 (alpha 1)               | 2.3.4000.12345   |                                                               |	
+|2.3 (alpha 2)	             |2.3.4000.15000    |                                                               |	
+|2.3 (beta 1)	             |2.3.4002.0	|                                                               |
+|2.3 (beta 2)	             |2.3.4007.1965     |                                                               |	
+|2.3 (beta 3)	             |2.3.4010.567      |                                                               |	
+|2.3 (rel candidate 1)	     |2.3.4100.15000	|Switch from Debug configuration to Release configuration       |
+|2.3 (official)	             |2.3.4100.15000	|Rel candidate 1 passed final testing, so no need to recompile it |
+|2.3.1 (hot fix 1)	     |2.3.4100.15000	|Oops, forgot to update the example file in the installer       |
+|2.3.2 (hot fix 2)	     |2.3.4122.6600	|Fixed a security vulnerability                                 |
