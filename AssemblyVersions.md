@@ -34,3 +34,11 @@ GUID leave empty
 The IDE stores the version as an AssemblyVersion attribute in AssemblyInfo.cs. It uses separate text fields for each version part; for example:
 
     |2|3|*| |
+
+## Set Major and Minor
+
+It's recommend that you set the major and minor versions, and use the default values for build and revision numbers. For example:
+
+    // In AssemblyInfo.cs
+    [assembly: AssemblyVersion("2.3.*")]
+    Outcomment or remove AssemblyFileVersion //[assembly: AssemblyFileVersion?("1.0.0.0")]
