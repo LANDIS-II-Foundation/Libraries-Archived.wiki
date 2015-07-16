@@ -22,4 +22,5 @@ Land Uses library (browse)
 
 _Notes_ 
 <sup>1</sup> There are two copies of this library's source code in the repository. It's not clear which one is active.
+
 <sup>2</sup> The source code for some libraries cannot be browsed because of problems with the repository's directory structure.
