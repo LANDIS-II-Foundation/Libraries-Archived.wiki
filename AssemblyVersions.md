@@ -50,13 +50,13 @@ The advantage of using these date and time based values for build and revision, 
 
 Therefore, you can distribute multiple releases of version 2.3 of your extension, and each release has a higher assembly version:
 
-|Extension Version (Release) | Assembly Version | Notes                                                         |
-|2.3 (alpha 1)               | 2.3.4000.12345   |                                                               |	
-|2.3 (alpha 2)	             |2.3.4000.15000    |                                                               |	
-|2.3 (beta 1)	             |2.3.4002.0	|                                                               |
-|2.3 (beta 2)	             |2.3.4007.1965     |                                                               |	
-|2.3 (beta 3)	             |2.3.4010.567      |                                                               |	
-|2.3 (rel candidate 1)	     |2.3.4100.15000	|Switch from Debug configuration to Release configuration       |
-|2.3 (official)	             |2.3.4100.15000	|Rel candidate 1 passed final testing, so no need to recompile it |
-|2.3.1 (hot fix 1)	     |2.3.4100.15000	|Oops, forgot to update the example file in the installer       |
-|2.3.2 (hot fix 2)	     |2.3.4122.6600	|Fixed a security vulnerability                                 |
+    |Extension Version (Release) | Assembly Version | Notes                                                         |
+    |2.3 (alpha 1)               | 2.3.4000.12345   |                                                               |	
+    |2.3 (alpha 2)	             |2.3.4000.15000    |                                                               |	
+    |2.3 (beta 1)	             |2.3.4002.0	|                                                               |
+    |2.3 (beta 2)	             |2.3.4007.1965     |                                                               |	
+    |2.3 (beta 3)	             |2.3.4010.567      |                                                               |	
+    |2.3 (rel candidate 1)	     |2.3.4100.15000	|Switch from Debug configuration to Release configuration       |
+    |2.3 (official)	             |2.3.4100.15000	|Rel candidate 1 passed final testing, so no need to recompile it |
+    |2.3.1 (hot fix 1)	     |2.3.4100.15000	|Oops, forgot to update the example file in the installer       |
+    |2.3.2 (hot fix 2)	     |2.3.4122.6600	|Fixed a security vulnerability                                 |
