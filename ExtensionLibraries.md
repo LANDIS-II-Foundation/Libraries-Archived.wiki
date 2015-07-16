@@ -8,20 +8,18 @@ An extension library contains functionality used by more than one extension. For
   * [Biomass Cohort library](BiomassCohortLibrary)
   * Leaf Biomass Cohort library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/leaf-biomass-cohort-library/trunk/src)
   * PnET Cohort library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/PnET-cohort-library/trunk/src)
-Succession library -- reproduction code shared by succession extensions (not browsable 2)
-I/O libraries
-Parameters library (browse)
-Metadata library (browse)
-Biomass library (browse)
-Climate Generation library (browse)
-Harvest libraries -- code for cutting trees on the landscape
-Site Harvest library (browse)
-Biomass Harvest library (browse)
-Harvest Management library (browse)
-Land Uses library (browse)
+* [Succession library](SuccessionLibrary) -- reproduction code shared by succession extensions
+* I/O libraries
+  * Parameters library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/parameters/trunk)
+  * Metadata library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/metadata/trunk/src)
+* [Biomass library](BiomassLibrary)
+* Climate Generation library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/clmate-generator-library/trunk)
+* [Harvest libraries](HarvestLibraries) -- code for cutting trees on the landscape
+  * [Site Harvest library](SiteHarvestLibrary)
+  * [Biomass Harvest library](BiomassHarvestLib)
+  * [Harvest Management library](HarvestManagementLibrary)
+* Land Uses library [(browse)](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/land-uses/trunk)
 
 _Notes_ 
 
 <sup>1</sup> There are two copies of this library's source code in the repository. It's not clear which one is active.
-
-<sup>2</sup> The source code for some libraries cannot be browsed because of problems with the repository's directory structure.
