@@ -25,7 +25,7 @@ Version 1.0.0 (official release)
 ## Release History
 
 Version 1.0.0 (release candidate 2) -- 12 February 2015
-* Changed reference library versions to Landis.Library.AgeOnlyCohorts.2.1.0-rc2 and Landis.Library.BiomassCohorts?.1.3.0-rc2
+* Changed reference library versions to Landis.Library.AgeOnlyCohorts.2.1.0-rc2 and Landis.Library.BiomassCohorts.1.3.0-rc2
 
 Version 1.0.0 (release candidate 1) -- 26 January 2015
 * The library's API has stabilized.
