@@ -1,5 +1,5 @@
 # Harvest Management Library
-This library is one of the HarvestLibraries. It provides data types for harvesting forests: management areas, stands, prescriptions. It also includes algorithms for stand ranking, stand selection and site selection.
+This library is one of the [Harvest Libraries](HarvestLibraries). It provides data types for harvesting forests: management areas, stands, prescriptions. It also includes algorithms for stand ranking, stand selection and site selection.
 
 Custodian
 Eric Gustafson
