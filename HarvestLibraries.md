@@ -8,4 +8,4 @@ Biomass Harvest -- Code for cutting biomass cohorts. Includes functionality for 
 ### Architecture
 This diagram shows the relationship between the harvest libraries and the extensions that use them.
 
-!(https://docs.google.com/drawings/d/1yaHbw1Ma_mATOcIScSQ3hWGN8OR2IKHA2PLoR2gKB1A/pub?w=960&h=720&nonsense=.png)
+![diagram](https://docs.google.com/drawings/d/1yaHbw1Ma_mATOcIScSQ3hWGN8OR2IKHA2PLoR2gKB1A/pub?w=960&h=720&nonsense=.png)
