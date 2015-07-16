@@ -1,7 +1,7 @@
 Home of various libraries that support extensions (not the core).
 
 ### General development wikis
-* Assembly Versions: Guidelines for setting assembly versions
+* [Assembly Versions](AssemblyVersions): Guidelines for setting assembly versions
 * Design patterns: Design patterns for LANDIS-II extensions
 * Extension Libraries: Summary of components that contain functionality shared by extensions
 * Model Class: A code idiom for accessing the core within an extension
