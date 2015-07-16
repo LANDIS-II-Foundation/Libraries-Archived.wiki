@@ -9,7 +9,7 @@ Home of various libraries that support extensions (not the core).
 * Windows installers: Windows setup programs for LANDIS-II extensions
 
 ### Library-specific wikis
-* Age Cohort: Code that defines a cohort with attributes of species and age only
+* [Age Cohort](AgeCohortLibrary): Code that defines a cohort with attributes of species and age only
 * Biomass: Code for functions shared by extensions that carry biomass as a cohort attribute
 * Biomass Cohort: Code that defines a cohort with attributes of species, age and biomass
 * [Biomass Harvest](BiomassHarvestLib): Code for cutting biomass cohorts at individual sites
