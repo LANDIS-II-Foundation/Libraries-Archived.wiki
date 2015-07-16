@@ -56,13 +56,13 @@ Other classes can then access the core with the Model.Core property; for example
                 }
             }
 
-        //---------------------------------------------------------------------
+            //---------------------------------------------------------------------
 
-        public static ISiteVar<bool> Disturbed
-        {
-            get {
-                return disturbed;
+            public static ISiteVar<bool> Disturbed
+            {
+                get {
+                    return disturbed;
+                }
             }
         }
-    }
     }
