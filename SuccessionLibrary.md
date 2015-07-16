@@ -19,20 +19,20 @@ The library [is distributed](LibraryReleaseProcess) as a [NuGet](Nuget) package 
 
 ## Roadmap
 Version 4.0.0 (official release)
+* Will be done after complete testing with extensions that use this library.
 
-Will be done after complete testing with extensions that use this library.
 Version 4.1.0
+* Incorporate Demographic Seeding algorithm
 
-Incorporate Demographic Seeding algorithm
-Release History
+## Release History
 Version 4.0.0 (release candidate 2) -- 12 February 2015
+* Dropped '-v4' from assembly name for backwards compatibility
+* Updated reference library to Landis.Library.AgeOnlyCohorts?.2.1.0-rc2
 
-Dropped '-v4' from assembly name for backwards compatibility
-Updated reference library to Landis.Library.AgeOnlyCohorts?.2.1.0-rc2
 Version 4.0.0 (release candidate 1) -- 27 January 2015
+* Updates to interfaces to allow cross-compatibility among cohort types. Enabled with addition of CohortSiteVar?.cs.
+* The first release to be distributed as a NuGet package
 
-Updates to interfaces to allow cross-compatibility among cohort types. Enabled with addition of CohortSiteVar?.cs.
-The first release to be distributed as a NuGet package
 Version 3.0.0 (alpha 3) -- prior to 13 January 2011 (when added to repository)
 
 Version 2.3.0 -- prior to 13 January 2011 (when added to repository)
