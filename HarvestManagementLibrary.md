@@ -1,10 +1,10 @@
 # Harvest Management Library
 This library is one of the [Harvest Libraries](HarvestLibraries). It provides data types for harvesting forests: management areas, stands, prescriptions. It also includes algorithms for stand ranking, stand selection and site selection.
 
-Custodian
+## Custodian
 Eric Gustafson
 
-Source Code
+## Source Code
 [Browse the project’s trunk](https://github.com/LANDIS-II-Foundation/Libraries/tree/master/harvest-mgmt/trunk)
 
 ## Binary Releases
