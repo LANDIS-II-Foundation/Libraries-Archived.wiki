@@ -9,7 +9,7 @@ _major version . minor version . build number . revision number_
 ## How to Set the Assembly Version
 If you use an IDE like Visual Studio or MonoDevelop, you can set the assembly's version via the project's properties.
 
-For Visual Studio: Check if your project has a folder contains a file AssemblyInfo?.cs (usually in a subfolder called properties). Open it if it does.
+For Visual Studio: Check if your project has a folder contains a file AssemblyInfo.cs (usually in a subfolder called properties). Open it if it does.
 
 If it does not, then go to project properties -> Application -> Assembly information, a popup screen will appear
 
@@ -41,4 +41,4 @@ It's recommend that you set the major and minor versions, and use the default va
 
     // In AssemblyInfo.cs
     [assembly: AssemblyVersion("2.3.*")]
-    Outcomment or remove AssemblyFileVersion //[assembly: AssemblyFileVersion?("1.0.0.0")]
+    Outcomment or remove AssemblyFileVersion //[assembly: AssemblyFileVersion("1.0.0.0")]
