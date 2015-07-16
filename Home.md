@@ -13,8 +13,8 @@ Home of various libraries that support extensions (not the core).
 * Biomass: Code for functions shared by extensions that carry biomass as a cohort attribute
 * Biomass Cohort: Code that defines a cohort with attributes of species, age and biomass
 * Biomass Harvest: Code for cutting biomass cohorts at individual sites
-* [Harvest Management](Harvest Management Library): Code for simulating harvest management
-* [Site Harvest](Site Harvest Library): Code for selecting and cutting whole cohorts at individual sites
+* [Harvest Management](HarvestManagementLibrary): Code for simulating harvest management
+* [Site Harvest](SiteHarvestLibrary): Code for selecting and cutting whole cohorts at individual sites
 * Succession: Code that defines functions used by succession extensions
 
 ### Miscellaneous development wikis 
