@@ -85,11 +85,11 @@ That SDK release has the minimal set of files necessary to compile these older I
 
 **NOTE**: If you compiled the extension with release candidate 3 (rc3) or a newer release of LANDIS-II 6.0, then you need to modify the Inno Setup script so it can find the extension's assembly. The line in the `[Files]` section that looks like this:
 
-    `Source: C:\Program Files\6.0\bin\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
+    Source: C:\Program Files\6.0\bin\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
 
 will need to have the path in the Source parameter updated for the revised [directory structure](https://github.com/LANDIS-II-Foundation/Core-Model/wiki/InstallationStructure):
 
-    `Source: C:\Program Files\v6\bin\extensions\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
+    Source: C:\Program Files\v6\bin\extensions\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
 
 That should be sufficient to rebuild the extension's installer. **This is an interim solution; eventually do option (B)**.
 
