@@ -38,3 +38,33 @@ In order to update the project's references permanently for version control, you
   1. In the XML editor, change the <HintPath> elements to use one of the two folders listed above. For example:
 
 ![](images/UpdatingExtensionsForCore60_1.png)
+
+## Updating Output Path for Release Configuration
+
+The output path for the Release configuration needs to be updated for the new extensions folder in the revised directory structure. In VS/VC#:
+
+1. Open the project's property pages:
+  * "Project" menu > extension name properties
+1. Select the tab for the "Output" page.
+1. At the top of that page, select "Active (Release)" or "Active" in the Configuration control.
+1. At the bottom of the page, make sure the "Output path:" field has this path:
+  * C:\Program Files\LANDIS-II\v6\bin\extensions
+
+## Obsolete Warnings for ICore Members
+
+3 members were mistakenly added to the ICore interface in earlier releases of version 6.0:
+
+* ICore.CreateTextFile(string)
+  * Unnecessarily relocated from the static Landis.Data class.
+* ICore.Load<T>(string, ITextParser<T>)
+  * Unnecessarily relocated from the static Landis.Data class.
+* ICore.Log
+  * Writing to this property bypasses the console. Writing to the ICore.UI property ensures output is written to both the console and the LANDIS-II log file.
+
+However, these members cannot be removed without breaking binary compatibility for extensions. Maintaining binary compatibility allows extensions compiled with these earlier releases to be installed and run with 6.0rc3. Therefore, instead of removing these erroneous members, they have been marked as obsolete. These markings cause the compiler to display warnings:
+
+* 'Landis.Core.ICore.CreateTextFile(string)' is obsolete: 'Use Landis.Data.CreateTextFile(...) instead'
+* 'Landis.Core.ICore.Load<T>(string, type name)' is obsolete: 'Use Landis.Data.Load<T>(...) instead'
+* 'Landis.Core.ICore.Log' is obsolete: 'Use the UI property instead.'
+
+**The obsolete warnings can be ignored if you don't have time to fix them right away; the extension will still work.**
