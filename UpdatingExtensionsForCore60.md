@@ -37,6 +37,7 @@ In order to update the project's references permanently for version control, you
   1. In the file selection dialog, select the project's .csproj file.
   1. In the XML editor, change the <HintPath> elements to use one of the two folders listed above. For example:
 
+    ...xml
     <Reference Include="Edu.Wisc.Forest.Flel.Util">
       <HintPath>C:\Program Files\LANDIS-II\v6\bin\6.0\Edu.Wisc.Forest.Flel.Util.dll</HintPath>
     </Reference>
@@ -52,3 +53,4 @@ In order to update the project's references permanently for version control, you
     <Reference Include="Landis.SpatialModeling">
       <HintPath>C:\Program Files\LANDIS-II\v6\bin\6.0\Landis.SpatialModeling.dll</HintPath>
     </Reference>
+    ...
