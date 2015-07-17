@@ -58,3 +58,40 @@ The only place in this example script that you need to change for your extension
 If you use a different software license for your extension, then you'll need to modify the `LicenseFile` directive in the `[Setup]` section to point to the appropriate license file.
 
 The script assumes that the extension's user guide is named "_Extension Name_ vX.Y User Guide.pdf". When the user guide is installed, the "X.Y" is replaced with the extension's version number (X = major version, Y = minor version). The version number is specified in the extension's info file. Keeping version numbers out of the names of source files allows the changes to the files to be tracked by version control software (e.g., Git).
+
+## Custom Preprocessor Directives
+
+The `initialize.iss` script looks for an optional file where a developer can specify custom Inno Setup pre-processor directives. This path of this file is:
+
+    %USERPROFILE%\config\LANDIS-II\ISPP-directives.iss
+
+So, for example, if the user is Sally, then the path to this custom file would be:
+
+    C:\Users\Sally\config\LANDIS-II\ISPP-directives.iss
+
+In this custom file, a developer can specify their organization; for example:
+
+    `#define Organization "Center for Research Computing, University of Notre Dame"`
+
+If the Organization variable is defined, then it will be used for the AppPublisher directive in the Setup section of the installer.
+
+***
+
+## Older Scripts
+If you have an existing Inno Setup script that uses the LANDIS_DEPLOY environment variable, you have two options:
+
+### (A) SDK 6.0, Release 01
+That SDK release has the minimal set of files necessary to compile these older Inno Setup scripts.
+
+**NOTE**: If you compiled the extension with release candidate 3 (rc3) or a newer release of LANDIS-II 6.0, then you need to modify the Inno Setup script so it can find the extension's assembly. The line in the `[Files]` section that looks like this:
+
+    `Source: C:\Program Files\6.0\bin\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
+
+will need to have the path in the Source parameter updated for the revised [directory structure](https://github.com/LANDIS-II-Foundation/Core-Model/wiki/InstallationStructure):
+
+    `Source: C:\Program Files\v6\bin\extensions\Landis.Extension.HelloWorld.dll; DestDir: {app}\bin`
+
+That should be sufficient to rebuild the extension's installer. **This is an interim solution; eventually do option (B)**.
+
+### (B) Update the script
+It's highly recommended that you update the Inno Setup script to follow the example above. It'll greatly simplify the release process going forward, reducing the likelihood of problems.
