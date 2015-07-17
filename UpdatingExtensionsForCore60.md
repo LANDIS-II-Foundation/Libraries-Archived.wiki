@@ -87,5 +87,6 @@ To fix the obsolete warnings, simply replace the members with the ones listed in
 1. In the "Look in:" field, select "Entire Solution".
 1. Click "Replace All" button.
 
-    | Find what:	| Model.Core.Log  | Model.Core.Load   | Model.Core.CreateTextFile  |
-    | Replace with:	| Model.Core.UI	  | Landis.Data.Load  | Landis.Data.CreateTextFile |
+
+      | Find what:	| Model.Core.Log  | Model.Core.Load   | Model.Core.CreateTextFile  |
+      | Replace with:	| Model.Core.UI	  | Landis.Data.Load  | Landis.Data.CreateTextFile |
