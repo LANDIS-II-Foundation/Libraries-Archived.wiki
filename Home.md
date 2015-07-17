@@ -6,7 +6,7 @@ Home of various libraries that support extensions (not the core).
 * [Extension Libraries](ExtensionLibraries): Summary of components that contain functionality shared by extensions
 * [Model Class](ModelClass): A code idiom for accessing the core within an extension
 * [Updating extensions for Core 6.0](UpdatingExtensionsForCore60): How to update extensions to compile with LANDIS-II 6.0
-* Windows installers: Windows setup programs for LANDIS-II extensions
+* [Windows installers](WindowsInstallers): Windows setup programs for LANDIS-II extensions
 
 ### Library-specific wikis
 * [Age Cohort](AgeCohortLibrary): Code that defines a cohort with attributes of species and age only
