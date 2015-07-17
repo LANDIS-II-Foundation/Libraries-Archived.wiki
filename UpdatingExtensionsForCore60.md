@@ -68,3 +68,24 @@ However, these members cannot be removed without breaking binary compatibility f
 * 'Landis.Core.ICore.Log' is obsolete: 'Use the UI property instead.'
 
 **The obsolete warnings can be ignored if you don't have time to fix them right away; the extension will still work.**
+
+## Disabling Obsolete Warnings Temporarily
+If you need to temporarily disable these obsolete warnings, do these steps in VS/VC#:
+
+1. Open the project's property pages:
+  * "Project" menu > extension name properties
+1. Select the tab for the "Build" page.
+1. In the "Suppress warnings:" field, enter "0618" (no quotes).
+  * CS0618 is the number of the compiler's obsolete warning.
+
+## Fixing Obsolete Warnings Permanently
+To fix the obsolete warnings, simply replace the members with the ones listed in the warnings. A replacement can be done across all the files in the solution. In VS/VC#:
+
+1. In the Edit menu, select Find and Replace >> Replace in Files
+1. In the Find and Replace dialog box, enter the obsolete member and its replacement.
+   * The table below shows examples where the extension uses the ModelClass idiom.
+1. In the "Look in:" field, select "Entire Solution".
+1. Click "Replace All" button.
+
+| Find what:	| Model.Core.Log  | Model.Core.Load   | Model.Core.CreateTextFile  |
+| Replace with:	| Model.Core.UI	  | Landis.Data.Load  | Landis.Data.CreateTextFile |
