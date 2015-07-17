@@ -71,7 +71,7 @@ So, for example, if the user is Sally, then the path to this custom file would b
 
 In this custom file, a developer can specify their organization; for example:
 
-    `#define Organization "Center for Research Computing, University of Notre Dame"`
+    #define Organization "Center for Research Computing, University of Notre Dame"
 
 If the Organization variable is defined, then it will be used for the AppPublisher directive in the Setup section of the installer.
 
