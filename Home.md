@@ -22,6 +22,6 @@ Home of various libraries that support extensions (not the core).
 _(not officially endorsed by the Technical Advisory Committee)_
 * Library Release Process: Instructions for packaging and distributing a library
 * Bintray: A web-based platform for distributing software releases
-* Myget: On-line service for NuGet packages 
+* [Myget](MyGet): On-line service for NuGet packages 
 * Nuget: Package manager for NET/Mono software
-* Software Development Kit: A collection of resources for LANDIS-II developers 
+* [Software Development Kit](SoftwareDevelopmentKit): A collection of resources for LANDIS-II developers 
