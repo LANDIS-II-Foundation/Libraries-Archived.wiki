@@ -14,11 +14,11 @@ The SDK version corresponds to a particular major version series of LANDIS-II. F
 ## Installation
 * Create a folder for the SDK; for example:
        
-    C:\Users\You\projects\LANDIS-II\SDK
+      C:\Users\You\projects\LANDIS-II\SDK
 * Get the zip file for the desired release listed below.
 * Unpack the zip file into its own subfolder of the SDK folder. For example, if you've downloaded release 02 of SDK v6, then unpack its contents into this subfolder:
 
-       C:\Users\You\projects\LANDIS-II\SDK\v6-r02
+         C:\Users\You\projects\LANDIS-II\SDK\v6-r02
 * Set the LANDIS_SDK environment to the particular release you want to use; for example,
 
-       LANDIS_SDK=%USERPROFILE%\projects\LANDIS-II\SDK\v6-r02
+         LANDIS_SDK=%USERPROFILE%\projects\LANDIS-II\SDK\v6-r02
