@@ -1,5 +1,7 @@
 Home of various libraries that support extensions (not the core).
 
+First, see the [**Repository Rules**](https://sites.google.com/site/landismodel/developers/developers-blog/repositoryrulesfromthetechnicaladvisorycommittee) from the Technical Advisory Committee.
+
 ### General development wikis
 * [Assembly Versions](AssemblyVersions): Guidelines for setting assembly versions
 * [Design patterns] (DesignPatterns): Design patterns for LANDIS-II extensions
