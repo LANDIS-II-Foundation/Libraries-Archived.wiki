@@ -29,3 +29,8 @@ When you are ready to upload your library package:
     * [ ] Include dependencies?
     * [ ] Mirror dependencies?
 * Click the **Add** button.
+
+## Possible Alternative
+We are not currently using the [official NuGet Gallery](http://www.nuget.org/) but we may decide to migrate there in the future. One benefit of that migration is that it would eliminate the need for developers to add the MyGet "landis-ii" feed as a package source to their IDEs. They would no longer need to do that because the IDEs come pre-configured with the official NuGet Gallery as a package source.
+
+One benefit of the MyGet service is its feed feature. We can configure who has access to upload packages to the "landis-ii" feed. For now, we'll continue using the MyGet service until we gain experience distributing packages as a community. We may decide that the feed functionality is worth keeping.
