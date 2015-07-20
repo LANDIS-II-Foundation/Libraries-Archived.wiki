@@ -11,3 +11,21 @@ You do not need a MyGet.org account to download packages from the landis-ii feed
 
     | Name    | LANDIS-II feed - MyGet.org         |
     | Source  | https://www.myget.org/F/landis-ii/ |
+
+## Uploading Packages
+
+You need a MyGet.org account to upload packages. There is a link to register for an account (it's free) on the [MyGet Sign in page](https://www.myget.org/Account/Login).
+
+Your account needs to be granted permission to upload packages to the "landis-ii" feed. After creating your account, post a message to the [LANDIS-II Developers group](https://groups.google.com/forum/#!forum/landis-ii-developers) to request this permission.
+
+When you are ready to upload your library package:
+
+* Sign into your account.
+* Navigate to the [landis-ii feed](https://www.myget.org/feed/Packages/landis-ii):
+* Click the "**+ Add a package…**" button.
+* In the “Add package” pop up dialog, select the “FROM AN UPLOADED PACKAGE” tab.
+* Under **Upload a Package**, browse to the folder with your package (usually the project’s deploy folder), and select the package.
+* Under **Upload Options**, uncheck these options:
+    * [ ] Include dependencies?
+    * [ ] Mirror dependencies?
+* Click the **Add** button.
