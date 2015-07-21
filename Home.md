@@ -23,7 +23,7 @@ First, see the [**Repository Rules**](https://sites.google.com/site/landismodel/
 ### Miscellaneous development wikis 
 _(not officially endorsed by the Technical Advisory Committee)_
 * Library Release Process: Instructions for packaging and distributing a library
-* Bintray: A web-based platform for distributing software releases
+* [Bintray](Bintray): A web-based platform for distributing software releases
 * [Myget](MyGet): On-line service for NuGet packages 
 * Nuget: Package manager for NET/Mono software
 * [Software Development Kit](SoftwareDevelopmentKit): A collection of resources for LANDIS-II developers 
