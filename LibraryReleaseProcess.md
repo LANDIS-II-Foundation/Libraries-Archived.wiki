@@ -29,7 +29,7 @@ Some [extension libraries](ExtensionLibraries) follow this process for packaging
 
 Prerequisites:
 
-* The (LANDIS-II SDK)[SoftwareDevelopmentKit] (release 05 or newer) which includes the (NuGet)[NuGet] command-line tool.
+* The [LANDIS-II SDK](SoftwareDevelopmentKit) (release 05 or newer) which includes the (NuGet)[NuGet] command-line tool.
 1. Update .nuspec file.
     * Set the version tag in the project's .nuspec file (deploy/package.nuspec).
     * Confirm the correct version numbers for any dependencies
