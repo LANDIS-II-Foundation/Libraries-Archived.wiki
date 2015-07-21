@@ -1,0 +1,3 @@
+Per its [web site](http://www.nuget.org/), "NuGet is the package manager for the Microsoft development platform including .NET." NuGet is included in Visual Studio 2012 and later versions; it's available as an extension for VS 2010 (but only for Professional, Premium, and Ultimate editions; see the NuGet documentation about [installing NuGet](http://www.nuget.org/)).
+
+Xamarin Studio 5 / MonoDevelop 5 also have [built-in NuGet support](http://lastexitcode.com/blog/2014/06/01/NuGetSupportInXamarinStudio5-0/). For earlier version of MonoDevelop and Xamarin Studio (version 3.0 and 4.x), there is a [NuGet addin](https://github.com/mrward/monodevelop-nuget-addin).
