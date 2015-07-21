@@ -20,3 +20,12 @@ Xamarin Studio 5 / MonoDevelop 5 also have [built-in NuGet support](http://laste
 * When you open a NuGet project you may see that some of the references are invalid. Right-click on the project name in the Solution Explorer and "Manage NuGet Packages..." At the top of the dialog box you will see a warning: "Some NuGet packages are missing from this solution." Click the Restore button to restore from your online package sources.
 * NuGet should download the packages to your src/Packages folder and fix the invalid references.
 * You will only need to do this the first time you open the solution/project. If the libraries are updated, and the packages.config folder is updated, follow the same process.
+
+## Packages for Extension Libraries
+At the moment, some [extension libraries](ExtensionLibraries) are [released](LibraryReleaseProcess) as NuGet packages. Library developers are not required to use this distribution method; there is currently no community standard or convention about how developers must distribute their libraries.
+
+## Creating NuGet Packages
+See Packaging the Library section on the [Library Release Process page](LibraryReleaseProcess).
+
+## Distributing NuGet Packages
+Currently, we are using the [MyGet](MyGet) on-line service to distribute library packages.
