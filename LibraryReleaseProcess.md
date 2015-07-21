@@ -45,7 +45,7 @@ Prerequisites:
     * Add an entry for the release in the "Release History" section of the library's wiki page.
         * Enter today's date for the release date.
         * Releases are listed in reverse chronological order (newest at the top).
-        * If the release already has an entry in the RoadMap? section, then move that entry into the Release History. Make verbs past tense (for example "Fix bug 000" to "Fixed bug 000").
+        * If the release already has an entry in the RoadMap section, then move that entry into the Release History. Make verbs past tense (for example "Fix bug 000" to "Fixed bug 000").
 1. Upload the package
     * [Upload the package](MyGet) to the [landis-ii feed](https://www.myget.org/gallery/landis-ii) at [MyGet](MyGet).
 1. Tag the source
