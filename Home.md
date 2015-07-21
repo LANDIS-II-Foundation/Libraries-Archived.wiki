@@ -22,7 +22,7 @@ First, see the [**Repository Rules**](https://sites.google.com/site/landismodel/
 
 ### Miscellaneous development wikis 
 _(not officially endorsed by the Technical Advisory Committee)_
-* Library Release Process: Instructions for packaging and distributing a library
+* [Library Release Process](LibraryReleaseProcess): Instructions for packaging and distributing a library
 * [Bintray](Bintray): A web-based platform for distributing software releases
 * [MyGet](MyGet): On-line service for NuGet packages 
 * [NuGet](NuGet): Package manager for NET/Mono software
