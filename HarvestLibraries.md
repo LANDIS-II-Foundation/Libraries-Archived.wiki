@@ -3,7 +3,7 @@
 
 [Biomass Harvest](BiomassHarvestLib) -- Code for cutting biomass cohorts. Includes functionality for partial harvesting.
 
-[Harvest Management](HarvestManagementLibrary) -- Data types for harvesting forests: management areas, stands, prescriptions. Algorithms for stand ranking, stand selection and site selection.
+[Harvest Management](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/wiki) -- Data types for harvesting forests: management areas, stands, prescriptions. Algorithms for stand ranking, stand selection and site selection.
 
 ### Architecture
 This diagram shows the relationship between the harvest libraries and the extensions that use them.
