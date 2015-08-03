@@ -37,5 +37,5 @@ Version 0.5.1 -- 24 November 2014
 
 [Version 0.5](https://bintray.com/landis-ii/libraries/Site-Harvest/0.5/view) -- 24 October 2014
 
-  *  First release after the original Harvest Library was split into two libraries (this library and the [Harvest Management Library](HarvestManagementLibrary).
+  *  First release after the original Harvest Library was split into two libraries (this library and the [Harvest Management Library](https://github.com/LANDIS-II-Foundation/Library-Harvest-Mgmt/wiki).
   *  [Browse source](https://code.google.com/p/landis-extensions/source/browse/#svn%2Flibs%2Fsite-harvest%2Ftags%2F0.5).
